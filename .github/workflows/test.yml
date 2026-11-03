@@ -1,0 +1,20 @@
+name: T5 - Job-level reusable workflow with semver tag
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  preflight:
+    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@v2
+    with:
+      enable-semgrep-scan: false
+      enable-dependency-review: false
+      enable-repolinter-check: false
+      enable-copyright-license-check: false
+      enable-commit-email-check: false
+      enable-commit-msg-check: false
+      enable-armor-checkers: false
+    permissions:
+      contents: read
+      security-events: write
