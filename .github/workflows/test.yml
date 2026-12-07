@@ -6,7 +6,7 @@ on:
 
 jobs:
   preflight:
-    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@v2
+    uses: qualcomm/qcom-reusable-workflows/.github/workflows/reusable-qcom-preflight-checks-orchestrator.yml@420e79d46d2eda17892a1fe882f22cc935d337e2
     with:
       enable-semgrep-scan: false
       enable-dependency-review: false
